@@ -12,3 +12,4 @@ def create_revenue_chart(csv_path, output_dir="charts/"):
 
 if __name__ == "__main__":
     create_revenue_chart("data/revenue_q4.csv")
+
